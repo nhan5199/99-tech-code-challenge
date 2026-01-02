@@ -4,6 +4,8 @@ var sum_to_n_a = function(n) {
         return "Not a number";
     }
 
+    //123
+
     if (n <= 1){
         return n;
     }
